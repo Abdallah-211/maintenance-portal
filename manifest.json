@@ -1,6 +1,6 @@
 {
-  "name": "صيانة الورديات - Maintenance Portal",
-  "short_name": "صيانة الورديات",
+  "name": "ELECNS",
+  "short_name": "ELECNS",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
